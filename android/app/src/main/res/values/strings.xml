@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GoParcel</string>
+    <string name="title_activity_main">GoParcel</string>
+    <string name="package_name">com.mesongo.mooveit</string>
+    <string name="custom_url_scheme">com.mesongo.mooveit</string>
+</resources>

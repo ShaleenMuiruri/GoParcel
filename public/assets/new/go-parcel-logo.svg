@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">GoParcel Logo</title>
+  <desc id="desc">A simplified parcel mark with a forward arrow forming a stylized G, optimized for small sizes.</desc>
+  <defs>
+    <linearGradient id="gpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="20" y="20" width="216" height="216" rx="36" fill="url(#gpGrad)"/>
+
+  <!-- Core mark: stylized G as motion arrow around a parcel cube -->
+  <!-- Outer G/arrow ring -->
+  <path
+    d="M206 128c0-43.63-34.37-78-78-78s-78 34.37-78 78 34.37 78 78 78c17.32 0 33.34-5.63 46.23-15.15 2.4-1.77 2.91-5.16 1.14-7.56-1.77-2.4-5.16-2.91-7.56-1.14-11.18 8.22-25 13.05-39.81 13.05-37.11 0-67.2-30.09-67.2-67.2S90.89 60.8 128 60.8 195.2 90.89 195.2 128v4.8h-36.8c-3.2 0-5.6 2.4-5.6 5.6s2.4 5.6 5.6 5.6H206V128z"
+    fill="#ECFDF5"
+    fill-rule="evenodd"
+    opacity="0.96"
+  />
+
+  <!-- Parcel cube (minimal) -->
+  <g transform="translate(88,86)">
+    <path d="M40 0L80 16 40 32 0 16 40 0Z" fill="#D1FAE5"/>
+    <path d="M0 16V56l40 16V32L0 16Z" fill="#BAE6FD" opacity="0.55"/>
+    <path d="M80 16V56l-40 16V32l40-16Z" fill="#A7F3D0"/>
+    <path d="M40 0v24l-40 16" fill="none" stroke="#065F46" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Forward chevron accent to emphasize speed -->
+  <path d="M160 116l24 12-24 12" fill="none" stroke="#065F46" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Shine highlight for subtle depth -->
+  <path d="M56 92c18-22 48-34 72-34" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="8" stroke-linecap="round"/>
+</svg>
+
+
